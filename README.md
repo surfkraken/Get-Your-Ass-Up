@@ -6,7 +6,7 @@ For those who treat the snooze button like a competitive sport, this shortcut un
 ## ⏰ Install the Shortcut
 
 
-### [Download Get Your Ass Up!](https://www.icloud.com/shortcuts/cbf0ed7bd9e84e34955f99b22704247f)
+### [Download Get Your Ass Up!](https://www.icloud.com/shortcuts/595f2ca90ba54f0890a755b5cfa25119)
 
 
 Create your own alarm schedules in seconds using Apple Shortcuts.
@@ -18,7 +18,7 @@ Create your own alarm schedules in seconds using Apple Shortcuts.
 ## 📢 Updates
 
 
-### Version 7.0 | Build 705
+### Version 7.0 | Build 707
 
 
 #### 🚀 What's New in v7
@@ -39,6 +39,10 @@ Tell Get Your Ass Up! how many hours you want to sleep, and it calculates exactl
 - **🔕 One-tap silence:** Turn off all alarms without deleting them.
 - **⚙️ About & Version Information:** View the current version, build number, and SurfKraken GitHub repository directly from the shortcut.
 
+
+#### Build 707
+
+Retro icons across the menus, an illustrated About guide, and a new management photo featuring Hayward - Strategic Account Ass-ociate.
 
 #### Build 705 Fix
 
